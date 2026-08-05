@@ -3,7 +3,11 @@ const cors = require('cors');
 
 const routers = require('./routes/routes');
 
-const PORT = 3001;
+require("dotenv").config({
+  path: ".env"
+});
+
+const PORT = process.env.PORT;
 
 const app = express();
 
